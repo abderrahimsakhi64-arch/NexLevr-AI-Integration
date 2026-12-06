@@ -1,0 +1,280 @@
+{
+  "info": {
+    "_postman_id": "0280f9ba-8a8f-4304-b079-142676261b3f",
+    "name": "Taroudant Weather Monitoring API",
+    "description": "## Overview\n\nThis collection demonstrates how to retrieve real-time weather information and hourly weather forecasts for Taroudant, Morocco, using the Open-Meteo public API.\n\n## API Provider\n\nOpen-Meteo ([https://open-meteo.com/](https://open-meteo.com/))\n\n## Requests Included\n\n1. **Get Current Weather in Taroudant**  \n    Retrieves current temperature, relative humidity, and wind speed.\n    \n2. **Get Hourly Weather Forecast in Taroudant**  \n    Retrieves hourly temperature, relative humidity, and precipitation probability for one forecast day.\n    \n\n## Technologies\n\n- Postman\n    \n- REST API\n    \n- HTTP GET\n    \n- JSON\n    \n- Open-Meteo API\n    \n\n## Purpose\n\nDemonstrate practical API communication, query parameter configuration, response inspection, and API documentation.\n\n## Practical Applications\n\nThe retrieved weather data can support weather dashboards, agricultural planning, smart irrigation, and environmental monitoring.\n\n## Authentication\n\nNo API key is required for these requests.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60427153",
+    "_collection_link": "https://go.postman.co/collection/60427153-0280f9ba-8a8f-4304-b079-142676261b3f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Current Weather in Taroudant",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.open-meteo.com/v1/forecast?latitude=30.47028&longitude=-8.87695&current=temperature_2m,relative_humidity_2m,wind_speed_10m",
+          "protocol": "https",
+          "host": [
+            "api",
+            "open-meteo",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "forecast"
+          ],
+          "query": [
+            {
+              "key": "latitude",
+              "value": "30.47028",
+              "description": "Geographic latitude of Taroudant"
+            },
+            {
+              "key": "longitude",
+              "value": "-8.87695",
+              "description": "Geographic longitude of Taroudant"
+            },
+            {
+              "key": "current",
+              "value": "temperature_2m,relative_humidity_2m,wind_speed_10m",
+              "description": "Specifies the requested current weather measurements"
+            }
+          ]
+        },
+        "description": "## Description\n\nRetrieves the current weather conditions for Taroudant, Morocco, using the Open-Meteo public API.\n\n## API Details\n\n- **API Provider:** Open-Meteo\n    \n- **Method:** GET\n    \n- **Endpoint:** [https://api.open-meteo.com/v1/forecast](https://api.open-meteo.com/v1/forecast)\n    \n\n## Query Parameters\n\n| Parameter | Value | Description |\n| --- | --- | --- |\n| latitude | 30.47028 | Latitude of Taroudant |\n| longitude | \\-8.87695 | Longitude of Taroudant |\n| current | temperature_2m,relative_humidity_2m,wind_speed_10m | Requested weather measurements |\n\n## Expected Response\n\nA JSON object containing:\n\n- Geographic coordinates\n    \n- Timezone and elevation\n    \n- Current temperature in Celsius\n    \n- Relative humidity in percentage\n    \n- Wind speed in km/h\n    \n\n## Test Result\n\n- HTTP Status: 200 OK\n    \n- Result: Successful\n    \n- Response Format: JSON\n    \n\n## Practical Application\n\nThis request demonstrates how external weather data can be retrieved and integrated into applications such as weather dashboards, agricultural monitoring systems, and smart environmental monitoring solutions."
+      },
+      "response": [
+        {
+          "name": "Successful Response - 200 OK",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.open-meteo.com/v1/forecast?latitude=30.47028&longitude=-8.87695&current=temperature_2m,relative_humidity_2m,wind_speed_10m",
+              "protocol": "https",
+              "host": [
+                "api",
+                "open-meteo",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "forecast"
+              ],
+              "query": [
+                {
+                  "key": "latitude",
+                  "value": "30.47028",
+                  "description": "Geographic latitude of Taroudant"
+                },
+                {
+                  "key": "longitude",
+                  "value": "-8.87695",
+                  "description": "Geographic longitude of Taroudant"
+                },
+                {
+                  "key": "current",
+                  "value": "temperature_2m,relative_humidity_2m,wind_speed_10m",
+                  "description": "Specifies the requested current weather measurements"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 25 Nov 2026 23:09:20 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "X-RateLimit-Cost",
+              "value": "1.0"
+            },
+            {
+              "key": "X-RateLimit-Limit",
+              "value": "600.0"
+            },
+            {
+              "key": "X-RateLimit-Remaining",
+              "value": "598.0"
+            },
+            {
+              "key": "X-RateLimit-Reset",
+              "value": "1795648162"
+            },
+            {
+              "key": "X-RateLimit-Window",
+              "value": "60"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "deflate"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"latitude\": 30.469566,\n    \"longitude\": -8.898489,\n    \"generationtime_ms\": 0.061631202697753906,\n    \"utc_offset_seconds\": 0,\n    \"timezone\": \"GMT\",\n    \"timezone_abbreviation\": \"GMT\",\n    \"elevation\": 237,\n    \"current_units\": {\n        \"time\": \"iso8601\",\n        \"interval\": \"seconds\",\n        \"temperature_2m\": \"°C\",\n        \"relative_humidity_2m\": \"%\",\n        \"wind_speed_10m\": \"km/h\"\n    },\n    \"current\": {\n        \"time\": \"2026-11-25T23:00\",\n        \"interval\": 900,\n        \"temperature_2m\": 15.4,\n        \"relative_humidity_2m\": 97,\n        \"wind_speed_10m\": 2.9\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Hourly Weather Forecast in Taroudant",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.open-meteo.com/v1/forecast?latitude=30.47028&longitude=-8.87695&hourly=temperature_2m,relative_humidity_2m,precipitation_probability&timezone=Africa/Casablanca&forecast_days=1",
+          "protocol": "https",
+          "host": [
+            "api",
+            "open-meteo",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "forecast"
+          ],
+          "query": [
+            {
+              "key": "latitude",
+              "value": "30.47028",
+              "description": "Geographic latitude of Taroudant"
+            },
+            {
+              "key": "longitude",
+              "value": "-8.87695",
+              "description": "Geographic longitude of Taroudant"
+            },
+            {
+              "key": "hourly",
+              "value": "temperature_2m,relative_humidity_2m,precipitation_probability",
+              "description": "Requests hourly temperature, humidity and precipitation probability"
+            },
+            {
+              "key": "timezone",
+              "value": "Africa/Casablanca",
+              "description": "Sets timestamps to the Africa/Casablanca timezone"
+            },
+            {
+              "key": "forecast_days",
+              "value": "1",
+              "description": "Number of forecast days requested"
+            }
+          ]
+        },
+        "description": "## Description\n\nRetrieves hourly weather forecast information for Taroudant, Morocco, using the Open-Meteo public API.\n\n## API Details\n\n- **Provider:** Open-Meteo\n    \n- **HTTP Method:** GET\n    \n- **Endpoint:** [https://api.open-meteo.com/v1/forecast](https://api.open-meteo.com/v1/forecast)\n    \n\n## Query Parameters\n\n- **latitude:** 30.47028\n    \n- **longitude:** -8.87695\n    \n- **hourly:** temperature_2m, relative_humidity_2m, precipitation_probability\n    \n- **timezone:** Africa/Casablanca\n    \n- **forecast_days:** 1\n    \n\n## Expected Response\n\nA JSON object containing:\n\n- Geographic coordinates\n    \n- Timezone and elevation\n    \n- Hourly timestamps\n    \n- Hourly temperature in °C\n    \n- Relative humidity in %\n    \n- Precipitation probability in %\n    \n\n## Test Result\n\n- **HTTP Status:** 200 OK\n    \n- **Result:** Successful\n    \n- **Response Format:** JSON\n    \n\n## Practical Application\n\nHourly weather forecasts can support agricultural planning, smart irrigation systems, transportation planning, and environmental monitoring."
+      },
+      "response": [
+        {
+          "name": "Successful Response - 200 OK",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.open-meteo.com/v1/forecast?latitude=30.47028&longitude=-8.87695&hourly=temperature_2m,relative_humidity_2m,precipitation_probability&timezone=Africa/Casablanca&forecast_days=1",
+              "protocol": "https",
+              "host": [
+                "api",
+                "open-meteo",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "forecast"
+              ],
+              "query": [
+                {
+                  "key": "latitude",
+                  "value": "30.47028",
+                  "description": "Geographic latitude of Taroudant"
+                },
+                {
+                  "key": "longitude",
+                  "value": "-8.87695",
+                  "description": "Geographic longitude of Taroudant"
+                },
+                {
+                  "key": "hourly",
+                  "value": "temperature_2m,relative_humidity_2m,precipitation_probability",
+                  "description": "Requests hourly temperature, humidity and precipitation probability"
+                },
+                {
+                  "key": "timezone",
+                  "value": "Africa/Casablanca",
+                  "description": "Sets timestamps to the Africa/Casablanca timezone"
+                },
+                {
+                  "key": "forecast_days",
+                  "value": "1",
+                  "description": "Number of forecast days requested"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Wed, 25 Nov 2026 23:10:10 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "X-RateLimit-Cost",
+              "value": "1.0"
+            },
+            {
+              "key": "X-RateLimit-Limit",
+              "value": "600.0"
+            },
+            {
+              "key": "X-RateLimit-Remaining",
+              "value": "599.0"
+            },
+            {
+              "key": "X-RateLimit-Reset",
+              "value": "1795648222"
+            },
+            {
+              "key": "X-RateLimit-Window",
+              "value": "60"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "deflate"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"latitude\": 30.469566,\n    \"longitude\": -8.898489,\n    \"generationtime_ms\": 0.15079975128173828,\n    \"utc_offset_seconds\": 0,\n    \"timezone\": \"Africa/Casablanca\",\n    \"timezone_abbreviation\": \"GMT\",\n    \"elevation\": 237,\n    \"hourly_units\": {\n        \"time\": \"iso8601\",\n        \"temperature_2m\": \"°C\",\n        \"relative_humidity_2m\": \"%\",\n        \"precipitation_probability\": \"%\"\n    },\n    \"hourly\": {\n        \"time\": [\n            \"2026-11-25T00:00\",\n            \"2026-11-25T01:00\",\n            \"2026-11-25T02:00\",\n            \"2026-11-25T03:00\",\n            \"2026-11-25T04:00\",\n            \"2026-11-25T05:00\",\n            \"2026-11-25T06:00\",\n            \"2026-11-25T07:00\",\n            \"2026-11-25T08:00\",\n            \"2026-11-25T09:00\",\n            \"2026-11-25T10:00\",\n            \"2026-11-25T11:00\",\n            \"2026-11-25T12:00\",\n            \"2026-11-25T13:00\",\n            \"2026-11-25T14:00\",\n            \"2026-11-25T15:00\",\n            \"2026-11-25T16:00\",\n            \"2026-11-25T17:00\",\n            \"2026-11-25T18:00\",\n            \"2026-11-25T19:00\",\n            \"2026-11-25T20:00\",\n            \"2026-11-25T21:00\",\n            \"2026-11-25T22:00\",\n            \"2026-11-25T23:00\"\n        ],\n        \"temperature_2m\": [\n            13.6,\n            13.7,\n            13.7,\n            13.5,\n            13.5,\n            13.5,\n            12.8,\n            12,\n            12.4,\n            16.8,\n            21,\n            23.2,\n            23.7,\n            24.6,\n            25,\n            25,\n            23.9,\n            21.7,\n            19.1,\n            17.5,\n            16.8,\n            16.4,\n            15.9,\n            15.4\n        ],\n        \"relative_humidity_2m\": [\n            94,\n            92,\n            89,\n            88,\n            86,\n            84,\n            88,\n            89,\n            87,\n            78,\n            55,\n            50,\n            51,\n            51,\n            57,\n            60,\n            67,\n            76,\n            87,\n            93,\n            95,\n            95,\n            96,\n            97\n        ],\n        \"precipitation_probability\": [\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0,\n            0\n        ]\n    }\n}"
+        }
+      ]
+    }
+  ]
+}
