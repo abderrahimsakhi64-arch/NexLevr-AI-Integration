@@ -49,3 +49,11 @@ Tool access required user approval.
 **Completed**
 
 Part of the NEXLEVR AI Integration Beginner Track.
+
+## Demonstration
+
+A practical demonstration of the MCP integration is available here:
+
+[Watch the MCP Server Demonstration](https://lnkd.in/p/edEUvnZK)
+
+The video demonstrates Claude Desktop interacting with the Filesystem MCP server to access and analyze the authorized business documents.
