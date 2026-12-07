@@ -1,0 +1,32 @@
+[
+  {
+    "id": "P001",
+    "name": "Arduino Uno R3",
+    "category": "Microcontrollers",
+    "price": 120
+  },
+  {
+    "id": "P002",
+    "name": "ESP32 Development Board",
+    "category": "Microcontrollers",
+    "price": 95
+  },
+  {
+    "id": "P003",
+    "name": "DHT11 Temperature Sensor",
+    "category": "Sensors",
+    "price": 25
+  },
+  {
+    "id": "P004",
+    "name": "Relay Module 5V",
+    "category": "Modules",
+    "price": 30
+  },
+  {
+    "id": "P005",
+    "name": "LED Pack",
+    "category": "Components",
+    "price": 15
+  }
+]

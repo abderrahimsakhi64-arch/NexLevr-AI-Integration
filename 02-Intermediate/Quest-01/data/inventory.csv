@@ -1,0 +1,6 @@
+product_id,product_name,quantity,warehouse
+P001,Arduino Uno R3,25,Main
+P002,ESP32 Development Board,12,Main
+P003,DHT11 Temperature Sensor,50,Main
+P004,Relay Module 5V,0,Main
+P005,LED Pack,100,Main
