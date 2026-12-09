@@ -1,0 +1,42 @@
+[
+    {
+        "id": "P001",
+        "name": "Arduino Uno R3",
+        "price": 120,
+        "currency": "MAD",
+        "stock": 25,
+        "category": "Microcontrollers"
+    },
+    {
+        "id": "P002",
+        "name": "ESP32 Dev Board",
+        "price": 95,
+        "currency": "MAD",
+        "stock": 12,
+        "category": "Microcontrollers"
+    },
+    {
+        "id": "P003",
+        "name": "DHT11",
+        "price": 25,
+        "currency": "MAD",
+        "stock": 50,
+        "category": "Sensors"
+    },
+    {
+        "id": "P004",
+        "name": "Relay Module 5V",
+        "price": 30,
+        "currency": "MAD",
+        "stock": 0,
+        "category": "Modules"
+    },
+    {
+        "id": "P005",
+        "name": "LED Pack",
+        "price": 15,
+        "currency": "MAD",
+        "stock": 100,
+        "category": "Components"
+    }
+]
