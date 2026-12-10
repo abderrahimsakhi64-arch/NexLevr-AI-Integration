@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker>
+<marker id="d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6B7280"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#C2410C"/></marker>
+</defs>
+<text x="800" y="38" font-size="24" font-weight="700" fill="#111827" text-anchor="middle">Electronics Store: AI Integration Architecture</text>
+<rect x="24" y="58" width="1552" height="138" rx="10" fill="none" stroke="#D1D5DB" stroke-width="1.3"/>
+<text x="44" y="133.0" font-size="17" font-weight="700" fill="#111827" text-anchor="start">1. User Access</text>
+<rect x="24" y="206" width="1552" height="212" rx="10" fill="none" stroke="#D1D5DB" stroke-width="1.3"/>
+<text x="44" y="318.0" font-size="17" font-weight="700" fill="#111827" text-anchor="start">2. AI Processing</text>
+<rect x="24" y="428" width="1552" height="254" rx="10" fill="none" stroke="#D1D5DB" stroke-width="1.3"/>
+<text x="44" y="551.0" font-size="17" font-weight="700" fill="#111827" text-anchor="start">3. Security and</text>
+<text x="44" y="573.0" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Integration</text>
+<rect x="24" y="692" width="1552" height="170" rx="10" fill="none" stroke="#D1D5DB" stroke-width="1.3"/>
+<text x="44" y="773.0" font-size="17" font-weight="700" fill="#111827" text-anchor="start">4. Business</text>
+<text x="44" y="795.0" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Applications</text>
+<rect x="250" y="74" width="280" height="106" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.8"/>
+<g transform="translate(375.0,101.0) scale(1.25)" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/></g>
+<text x="390.0" y="149.0" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Employee</text>
+<rect x="580" y="74" width="280" height="106" rx="8" fill="#F0FDF4" stroke="#15803D" stroke-width="1.8"/>
+<g transform="translate(705.0,92.5) scale(1.25)" fill="none" stroke="#15803D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></g>
+<text x="720.0" y="140.5" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Authentication</text>
+<text x="720.0" y="159.5" font-size="13" font-weight="400" fill="#374151" text-anchor="middle">Identity verification</text>
+<path d="M530 127H578" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<text x="555" y="117" font-size="12" font-weight="400" fill="#111827" text-anchor="middle">Sign in</text>
+<rect x="580" y="224" width="280" height="132" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<g transform="translate(705.0,255.5) scale(1.25)" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M9 17h6"/><circle cx="9" cy="13" r="1"/><circle cx="15" cy="13" r="1"/></g>
+<text x="720.0" y="303.5" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">AI Business Assistant</text>
+<text x="720.0" y="322.5" font-size="13" font-weight="400" fill="#374151" text-anchor="middle">Processes employee requests</text>
+<rect x="910" y="224" width="280" height="132" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<g transform="translate(1035.0,238.5) scale(1.25)" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18l-7 8v7l-4 2v-9z"/></g>
+<text x="1050.0" y="286.5" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Sensitive Data Filtering</text>
+<text x="1050.0" y="305.5" font-size="13" font-weight="400" fill="#374151" text-anchor="middle">Never sends: passwords, API keys,</text>
+<text x="1050.0" y="322.5" font-size="13" font-weight="400" fill="#374151" text-anchor="middle">tokens, payment card details,</text>
+<text x="1050.0" y="339.5" font-size="13" font-weight="400" fill="#374151" text-anchor="middle">confidential customer information</text>
+<rect x="1240" y="224" width="280" height="132" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+<g transform="translate(1365.0,255.5) scale(1.25)" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19h11a4 4 0 000-8 6 6 0 00-11.6-1A4.5 4.5 0 007 19z"/></g>
+<text x="1380.0" y="303.5" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">External AI Model</text>
+<text x="1380.0" y="322.5" font-size="13" font-weight="400" fill="#374151" text-anchor="middle">Receives filtered data only</text>
+<path d="M720 180V222" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<text x="730" y="201" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Verified employee</text>
+<path d="M580 290H390V182" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<text x="485" y="281" font-size="12" font-weight="400" fill="#111827" text-anchor="middle">Replies and drafts</text>
+<path d="M860 270H908" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<path d="M910 310H862" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<path d="M1190 270H1238" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<path d="M1240 310H1192" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<rect x="580" y="448" width="280" height="100" rx="8" fill="#F0FDF4" stroke="#15803D" stroke-width="1.8"/>
+<g transform="translate(705.0,463.5) scale(1.25)" fill="none" stroke="#15803D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></g>
+<text x="720.0" y="511.5" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Access Control</text>
+<text x="720.0" y="530.5" font-size="13" font-weight="400" fill="#374151" text-anchor="middle">Least-privilege permissions</text>
+<rect x="910" y="448" width="280" height="100" rx="8" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.8"/>
+<g transform="translate(1035.0,463.5) scale(1.25)" fill="none" stroke="#C2410C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-5 4-7 7-7s4 .5 5 1M14 17l3 3 5-6"/></g>
+<text x="1050.0" y="511.5" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Human Approval</text>
+<text x="1050.0" y="530.5" font-size="13" font-weight="400" fill="#374151" text-anchor="middle">Employee approves sensitive actions</text>
+<rect x="1240" y="448" width="280" height="100" rx="8" fill="#F0FDF4" stroke="#15803D" stroke-width="1.8"/>
+<g transform="translate(1365.0,463.5) scale(1.25)" fill="none" stroke="#15803D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 11l9-5M7.5 13l9 5"/></g>
+<text x="1380.0" y="511.5" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Secure Integration Gateway</text>
+<text x="1380.0" y="530.5" font-size="13" font-weight="400" fill="#374151" text-anchor="middle">Only route to applications</text>
+<path d="M660 356V446" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<text x="652" y="408" font-size="12" font-weight="400" fill="#111827" text-anchor="end">Action request</text>
+<path d="M1290 448V388H780V358" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<text x="1035" y="380" font-size="12" font-weight="400" fill="#111827" text-anchor="middle">Application data</text>
+<path d="M860 498H908" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<path d="M1190 498H1238" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<rect x="580" y="590" width="280" height="80" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.8"/>
+<g transform="translate(705.0,595.5) scale(1.25)" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="720.0" y="643.5" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Security Monitoring</text>
+<text x="720.0" y="662.5" font-size="13" font-weight="400" fill="#374151" text-anchor="middle">Flags unusual activity</text>
+<rect x="910" y="590" width="280" height="80" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.8"/>
+<g transform="translate(1035.0,595.5) scale(1.25)" fill="none" stroke="#6B7280" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6zM9 10h7M9 14h7M9 18h5"/></g>
+<text x="1050.0" y="643.5" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Central Activity Logs</text>
+<text x="1050.0" y="662.5" font-size="13" font-weight="400" fill="#374151" text-anchor="middle">User, application, action, date and time</text>
+<path d="M800 548V570H970V588" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#d)" />
+<path d="M1050 548V588" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#d)" />
+<path d="M1300 548V570H1130V588" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#d)" />
+<path d="M910 630H862" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#d)" />
+<path d="M1450 548V712M370 712H1450" fill="none" stroke="#374151" stroke-width="1.8"/>
+<path d="M370 712V736" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<rect x="250" y="738" width="240" height="112" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.8"/>
+<g transform="translate(355,750) scale(1.25)" fill="none" stroke="#4B5563" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></g>
+<text x="370" y="801" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Email</text>
+<rect x="280" y="820" width="180" height="22" rx="11" fill="#FFF7ED" stroke="#C2410C"/>
+<text x="370" y="835" font-size="12" font-weight="700" fill="#9A3412" text-anchor="middle">Approval to send</text>
+<path d="M634 712V736" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<rect x="514" y="738" width="240" height="112" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.8"/>
+<g transform="translate(619,750) scale(1.25)" fill="none" stroke="#4B5563" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l7 12-3 5H5l-3-5zM9 4l7 12M15 4L8 16M2 16h20"/></g>
+<text x="634" y="801" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Google Drive</text>
+<rect x="544" y="820" width="180" height="22" rx="11" fill="#FFFFFF" stroke="#6B7280"/>
+<text x="634" y="835" font-size="12" font-weight="700" fill="#374151" text-anchor="middle">Permitted files only</text>
+<path d="M898 712V736" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<rect x="778" y="738" width="240" height="112" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.8"/>
+<g transform="translate(883,750) scale(1.25)" fill="none" stroke="#4B5563" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2.5"/><path d="M5.5 17c0-4 7-4 7 0M15 9h3M15 13h3"/></g>
+<text x="898" y="801" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">CRM</text>
+<rect x="808" y="820" width="180" height="22" rx="11" fill="#FFF7ED" stroke="#C2410C"/>
+<text x="898" y="835" font-size="12" font-weight="700" fill="#9A3412" text-anchor="middle">Approval for key edits</text>
+<path d="M1162 712V736" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<rect x="1042" y="738" width="240" height="112" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.8"/>
+<g transform="translate(1147,750) scale(1.25)" fill="none" stroke="#4B5563" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.5-4.5A8.5 8.5 0 1112 20.5a9 9 0 01-4-1z"/><path d="M8.5 11h7M8.5 14h4"/></g>
+<text x="1162" y="801" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">WhatsApp Business</text>
+<rect x="1072" y="820" width="180" height="22" rx="11" fill="#FFF7ED" stroke="#C2410C"/>
+<text x="1162" y="835" font-size="12" font-weight="700" fill="#9A3412" text-anchor="middle">Approval to send</text>
+<path d="M1426 712V736" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<rect x="1306" y="738" width="240" height="112" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.8"/>
+<g transform="translate(1411,750) scale(1.25)" fill="none" stroke="#4B5563" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c4 4 4 14 0 18M12 3c-4 4-4 14 0 18"/></g>
+<text x="1426" y="801" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Website CMS</text>
+<rect x="1336" y="820" width="180" height="22" rx="11" fill="#FFF7ED" stroke="#C2410C"/>
+<text x="1426" y="835" font-size="12" font-weight="700" fill="#9A3412" text-anchor="middle">Approval to publish</text>
+<path d="M520 884H570" fill="none" stroke="#374151" stroke-width="1.8"  marker-end="url(#a)" />
+<text x="580" y="889" font-size="13" font-weight="400" fill="#111827" text-anchor="start">Data flow</text>
+<path d="M700 884H750" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#d)" />
+<text x="760" y="889" font-size="13" font-weight="400" fill="#111827" text-anchor="start">Logging and monitoring</text>
+<rect x="972" y="877" width="26" height="15" rx="4" fill="#FFF7ED" stroke="#C2410C"/>
+<text x="1008" y="889" font-size="13" font-weight="400" fill="#111827" text-anchor="start">Needs employee approval</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0OTNiMWUwZi01ZDBmLTQxZDMtYTQxMy0zZWUyNGI2ODA2MWEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaK13BlEIAF2TWYb8ifQDv8QAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphYTAzMTIzMC01YTAyLTRjMGMtOWMwZC1hMTA1Zjc2YTA3NDhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+GPu27V6Cw4+cVXfd2qqdQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggdpE1pmoW6Yjib0Uc6yUz5UZLGLqre0GHvb4beqZZ/JWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLhHWq2AQBthkntWR5G4rdgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGFXnr5jYhR2LH+dnul9iO7w7+nhVz/J625SL4Y7wXilZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTm7Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQ5M2IxZTBmLTVkMGYtNDFkMy1hNDEzLTNlZTI0YjY4MDYxYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQxOGRlYzAwLWNmMDctNGFlNy1iYTc2LTQxZWY2Yjk2ZWQ4MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB2kTWmahbpiOJvRRzrJTPlRksYuqt7QYe9vht6pln8laJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgggyTS8ZadQt5NhcNeQRLMui1ObUi29zllwvq8w/6Ftm2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggi7UgSWKNUH925xBO2RdzUK2weT7faXzHFRqK2pMMGBp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQD0qUi/qNyiumuLS+0gImpYh4T0SISD8x4NM/eZgZmItE8N12Ps8mh9vQYWrwUHLD3QgYk+AW7kV/mSjdJ6Vddc=</c2pa:manifest></metadata></svg>
